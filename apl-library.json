@@ -1,20 +1,20 @@
 {
-  "name": "localstack_client",
-  "package": "localstack-client",
-  "version": "1.0.0",
-  "title": "مكتبة localstack_client — مكتبة localstack_client للغة APL للغة APL",
-  "description": "مكتبة localstack_client للغة APL. كلمات عربية للغة APL تلف حزمة localstack_client.",
-  "entry": "localstack_client_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "localstack-client"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "localstack_client"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-localstack_client"
+ "name": "localstack_client",
+ "package": "localstack-client",
+ "version": "1.0.0",
+ "title": "مكتبة localstack_client للغة APL",
+ "description": "مكتبة localstack_client للغة APL. كلمات عربية للغة APL تلف حزمة localstack_client.",
+ "entry": "localstack_client_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "localstack-client"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "localstack_client"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-localstack_client"
 }
